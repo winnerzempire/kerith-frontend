@@ -1,0 +1,67 @@
+.quotation-container {
+  max-width: 700px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.quotation-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.quotation-header h2 {
+  color: #ed1c23;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.quotation-header p {
+  color: #555;
+  font-size: 15px;
+}
+
+.quotation-form .form-group {
+  margin-bottom: 20px;
+}
+
+.quotation-form label {
+  display: block;
+  font-weight: 600;
+  color: #b2832e;
+  margin-bottom: 6px;
+}
+
+.quotation-form input,
+.quotation-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d8d7d4;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.quotation-form input:focus,
+.quotation-form textarea:focus {
+  border-color: #04adef;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #ed1c23, #f47477);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #b2832e, #cbb03e);
+}

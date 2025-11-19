@@ -1,0 +1,137 @@
+:root {
+  --primary: #04adef;
+  --accent: #ed1c23;
+  --gold: #f1db72;
+  --pink: #f9b7ba;
+  --gray: #d8d7d4;
+  --brown: #b2832e;
+}
+
+.contactus-wrapper {
+  background: #fff;
+  padding: 60px 0;
+}
+
+.contactus-container {
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.contactus-info {
+  flex: 1;
+  background: var(--pink);
+  padding: 40px;
+  border-radius: 10px;
+  color: #333;
+  min-width: 300px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contactus-info h2 {
+  color: var(--accent);
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.contactus-info p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.info-block {
+  margin-top: 20px;
+}
+
+.info-block h4 {
+  color: var(--brown);
+  margin-bottom: 8px;
+}
+
+/* RIGHT SIDE */
+.contactus-form {
+  flex: 1.2;
+  background: var(--gray);
+  padding: 40px;
+  border-radius: 10px;
+  min-width: 320px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contactus-form h3 {
+  color: var(--accent);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--primary);
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  width: 100%;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, var(--brown), var(--gold));
+}
+
+.success-msg {
+  background: #d1f8d1;
+  color: #2e7d32;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* MAP */
+.contactus-map {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  padding: 0 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contactus-container {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,248 @@
+/* ================================
+   HEADER STYLING (KERITH TECHNOLOGY)
+   ================================ */
+
+.header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: 'Inter', sans-serif;
+}
+
+/* -------- Top Bar -------- */
+.header-top {
+  background-color: #C7A33F; /* Red top bar */
+  color: black;
+  font-size: 0.85rem;
+}
+
+.header-top .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2rem;
+}
+
+.header-top .contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.shipping-info {
+  font-weight: 500;
+}
+
+/* -------- Main Header -------- */
+.header-main {
+  background-color: white; /* Gold background */
+  color: #ffffff;
+}
+
+.header-main .container {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  gap: 1.5rem;
+}
+
+/* Logo */
+.logo img {
+  height: 50px;
+  object-fit: contain;
+  filter: none; /* keeps natural logo colors (blue logo) */
+}
+
+/* Desktop Search */
+.header-search-desktop {
+  flex: 1;
+  margin: 0 2rem;
+}
+
+/* Header Actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* -------- Buttons (All header buttons) -------- */
+.header-actions .action-btn,
+.header-content .nav-button {
+  background-color: #F8F9FA; /* Red button */
+  color: black; /* White text */
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.header-actions .action-btn:hover,
+.header-content .nav-button:hover {
+  background-color: #ffffff; /* invert on hover */
+  color: #C7A33F; /* gold text on hover */
+  border: 1px solid #C7A33F;
+}
+
+/* Cart Count Badge */
+.cart-count-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: #00AEEF; /* Red badge */
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Account Dropdown */
+.account-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  width: 200px;
+  z-index: 100;
+  padding: 0.5rem 0;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  color: #333333;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #ED1C24;
+  color: #ffffff;
+}
+
+.logout-btn {
+  border-top: 1px solid #ddd;
+}
+
+.dropdown-divider {
+  height: 1px;
+  background-color: #ddd;
+  margin: 0.25rem 0;
+}
+
+.dropdown-note {
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  color: #555555;
+}
+
+/* Nav Menu Links */
+.nav-menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #ED1C24;
+}
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff; /* subtle underline */
+  transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+/* Mobile Search Bar */
+.header-search-mobile {
+  display: none;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 992px) {
+  .header-content {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .header-search-desktop {
+    display: none;
+  }
+
+  .header-search-mobile {
+    display: block;
+    padding: 0.5rem 2rem;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .header-actions {
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-main .container {
+    padding: 0;
+  }
+
+  .dropdown-menu {
+    right: -1rem;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+}

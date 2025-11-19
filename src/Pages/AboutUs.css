@@ -1,0 +1,181 @@
+/* ===============================
+   ABOUT US PAGE STYLING
+   =============================== */
+
+.about-us-page {
+  font-family: 'Inter', sans-serif;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* ---------------- Hero Section ---------------- */
+.about-hero {
+  background-color: #FFFFFF; /* 60% white */
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about-hero .aboutcontainer {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-hero h1 {
+  color: #c7a33f; /* 20% blue */
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.about-hero .intro {
+  color: #B3B3B3; /* subtle gray */
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ---------------- Our Story / Mission ---------------- */
+.about-story {
+  background-color: #FFFFFF;
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-story h2 {
+  color: #c7a33f; /* blue */
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about-story p {
+  color: #333333; /* primary text */
+  margin-bottom: 15px;
+}
+
+/* ---------------- Why Choose Us ---------------- */
+.about-why {
+  background-color: #F9F9F9; /* light neutral background */
+  padding: 60px 20px;
+}
+
+.about-why h2 {
+  color: #c7a33f;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.feature {
+  background-color: #FFFFFF;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  flex: 1 1 250px;
+  max-width: 300px;
+  text-align: center;
+}
+
+.feature h3 {
+  color: #ED1C24; /* 7% red */
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  color: #333333;
+  font-size: 1rem;
+}
+
+/* ---------------- Our Values ---------------- */
+.about-values {
+  background-color: #FFFFFF;
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-values h2 {
+  color: #c7a33f;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.values-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.values-list li {
+  margin-bottom: 15px;
+  font-size: 1rem;
+  color: #333333;
+}
+
+.values-list li strong {
+  color: #C7A33F; /* gold accent */
+}
+
+/* ---------------- Meet the Team ---------------- */
+.about-team {
+  background-color: #F9F9F9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-team h2 {
+  color: #c7a33f;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about-team p {
+  color: #333333;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ---------------- Call to Action ---------------- */
+.about-cta {
+  background-color: #c7a33f; /* 20% blue */
+  padding: 60px 20px;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.about-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.btn-aboutus {
+  background-color: #ED1C24; /* CTA red */
+  color: #FFFFFF;
+  padding: 12px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.about-cta .btn:hover {
+  background-color: #C7A33F; /* hover gold accent */
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+  .features-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .feature {
+    max-width: 100%;
+  }
+}

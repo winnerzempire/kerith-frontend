@@ -1,0 +1,88 @@
+.new-arrivals-section {
+  background: #fafafa;
+  padding: 70px 0;
+  box-sizing: border-box;
+}
+
+.new-arrivals-section .container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section title */
+.new-arrivals-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #222;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #C7A33F ;
+  margin: 12px auto 0;
+  border-radius: 3px;
+}
+
+/* Product grid tweaks for this section */
+.new-arrivals-section .product-grid {
+  gap: 24px;
+}
+
+.new-arrivals-section .product-card {
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.new-arrivals-section .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Center product info */
+.new-arrivals-section .product-info {
+  text-align: center;
+}
+
+/* Make image a bit taller and cleaner */
+.new-arrivals-section .product-image-container {
+  aspect-ratio: 4/5;
+  background: #f7f7f7;
+  border-bottom: 1px solid #eee;
+}
+
+/* Add “View All” button */
+.view-all-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.view-all-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 2px solid #C7A33F ;
+  color: #C7A33F ;
+  font-weight: 600;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.view-all-btn:hover {
+  background: #ED1C24;
+  color: #fff;
+}

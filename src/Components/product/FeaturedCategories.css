@@ -1,0 +1,33 @@
+
+
+.featured-categories {
+  background-color: #f7f2f2 ;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.categories-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+
+.category-item h4 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #000;
+  margin-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+.category-item p {
+  font-size: 14px;
+  color: #777;
+}
+
+.category-item:hover h4 {
+  color: #00AEEF; /* brand blue */
+  cursor: pointer;
+}

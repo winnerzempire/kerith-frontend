@@ -1,0 +1,80 @@
+.product-slider-container {
+  width: 100%;
+  padding: 2rem 0;
+  background: #f9f9f9;
+  position: relative;
+}
+
+.slider-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00AEEF;
+  margin-bottom: 1rem;
+}
+
+.slider-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.product-card {
+  min-width: 220px;
+  margin: 0 10px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-image {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.slide-btn {
+  background: #00AEEF;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.slide-btn:hover {
+  background: #ED1C24;
+}
+
+.left {
+  position: absolute;
+  left: 10px;
+  z-index: 10;
+}
+
+.right {
+  position: absolute;
+  right: 10px;
+  z-index: 10;
+}

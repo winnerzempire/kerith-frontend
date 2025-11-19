@@ -1,0 +1,69 @@
+/* ================== Global Reset ================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* ensures padding/margin don't cause overflow */
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+/* ================== Navigation ================== */
+.navigation {
+  width: 100%;
+  left: 0;
+  top: 0;
+  z-index: 1200;
+  position: sticky; /* sticky is safer than fixed for overflow */
+}
+
+.nav-inner {
+  max-width: var(--container-width, 1200px);
+  margin: 0 auto;
+  padding: 0.6rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Mega Menu Fix */
+.mega-menu {
+  position: absolute;
+  top: calc(var(--nav-height, 72px) + 6px);
+  left: 50%;
+  transform: translateX(-50%); /* center the menu */
+  width: 100%;
+  max-width: var(--container-width, 1200px);
+  padding: 18px;
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 30px 60px rgba(18,18,18,0.08);
+}
+
+/* ================== Grid Fix ================== */
+.product-list-content,
+.product-grid,
+.mega-menu-content,
+.categories-grid,
+.brands-grid {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ================== Mobile Adjustments ================== */
+@media (max-width: 1200px) {
+  .mega-menu-content { grid-template-columns: 1fr 1fr minmax(200px, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .nav-list { display: none; }
+  .mega-menu { display: none; }
+  .categories-grid { grid-template-columns: 1fr; }
+  .brands-grid { grid-template-columns: 1fr 1fr; }
+}
